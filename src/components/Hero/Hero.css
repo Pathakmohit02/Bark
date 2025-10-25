@@ -1,0 +1,90 @@
+.hero-section {
+  background-image: url('../../../public/main.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+  padding-left: 10%;
+}
+
+.hero-section h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+
+.hero-section button {
+  padding: 15px 30px;
+  font-size: 1.2em;
+  background-color: #007b7f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.hero-section .hero-title {
+  font-size: 3em;
+  margin-bottom: 20px;
+  color: black;
+  text-align: left; /* Explicitly set text alignment for title */
+}
+
+.contact-button {
+  padding: 15px 30px;
+  font-size: 1.2em;
+  background-color: #007b7f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.button-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px; /* Increased from 20px to 40px */
+  padding-right: 88%; /* Adjusted from 10% to 15% to move button further left */
+  /* If the text has a fixed width, you might need a different approach */
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    background-image: none; /* Remove background image on small screens */
+    height: auto;
+    padding-left: 0;
+  }
+
+  .hero-section .hero-image-container-mobile {
+    background-image: url('../../../public/main.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 50vh; /* Half the screen height for the image */
+    width: 100%;
+    display: block; /* Display on small screens */
+  }
+
+  .hero-section .hero-content-mobile {
+    background-color: white;
+    color: black;
+    padding: 20px 1%; /* Even further reduced horizontal padding */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-section .hero-title {
+    color: black;
+    text-align: center;
+    font-size: 1.8em; /* Even further reduced font size */
+  }
+
+  .hero-section .button-wrapper {
+    padding-right: 0; /* Remove right padding on mobile */
+    justify-content: center; /* Center button on mobile */
+  }
+}
